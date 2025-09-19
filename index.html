@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Web2 - CRUD de Usuarios</title>
+<link rel="stylesheet" href="/public/estilos.css">
+</head>
+<body>
+<header role="banner">
+<h1>Gestión de Usuarios</h1>
+<nav role="navigation" aria-label="Principal">
+<a href="/public/index.html">Inicio</a>
+<a href="/public/listar.php">Lista</a>
+<a href="/public/login.php">Iniciar sesión</a>
+</nav>
+</header>
+
+
+<main>
+<section aria-labelledby="form-title">
+<h2 id="form-title">Registrar usuario</h2>
+<form action="/public/registro.php" method="post" role="form" aria-label="Formulario de registro">
+<label for="nombre">Nombre</label>
+<input id="nombre" name="nombre" type="text" required aria-required="true">
+<button type="submit">Registrar</button>
+</form>
+</section>
+
+
+<section>
+<h2>Lista de usuarios</h2>
+<div id="lista">
+<a href="/public/listar.php">Ver listado</a>
+</div>
+</section>
+</main>
+
+
+<footer role="contentinfo">
+<p>Proyecto MVC - Web2</p>
+</footer>
+</body>
+</html>
